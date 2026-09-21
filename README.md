@@ -21,8 +21,12 @@ CS student at La Rochelle University. Passionate about full-stack development an
     <td><img src="https://img.shields.io/badge/PHP-0f172a?style=for-the-badge&logo=php&logoColor=777BB4"/> <img src="https://img.shields.io/badge/Symfony-0f172a?style=for-the-badge&logo=symfony&logoColor=white"/> <img src="https://img.shields.io/badge/Java-0f172a?style=for-the-badge&logo=openjdk&logoColor=ED8B00"/> <img src="https://img.shields.io/badge/Spring_Boot-0f172a?style=for-the-badge&logo=springboot&logoColor=6DB33F"/></td>
   </tr>
   <tr>
+    <td align="center"><strong>Mobile</strong></td>
+    <td><img src="https://img.shields.io/badge/Kotlin-0f172a?style=for-the-badge&logo=kotlin&logoColor=7F52FF"/> <img src="https://img.shields.io/badge/Flutter-0f172a?style=for-the-badge&logo=flutter&logoColor=02569B"/></td>
+  </tr>
+  <tr>
     <td align="center"><strong>Databases</strong></td>
-    <td><img src="https://img.shields.io/badge/MySQL-0f172a?style=for-the-badge&logo=mysql&logoColor=white"/> <img src="https://img.shields.io/badge/MongoDB-0f172a?style=for-the-badge&logo=mongodb&logoColor=47A248"/> <img src="https://img.shields.io/badge/Redis-0f172a?style=for-the-badge&logo=redis&logoColor=FF4438"/></td>
+    <td><img src="https://img.shields.io/badge/MySQL-0f172a?style=for-the-badge&logo=mysql&logoColor=white"/> <img src="https://img.shields.io/badge/MongoDB-0f172a?style=for-the-badge&logo=mongodb&logoColor=47A248"/> <img src="https://img.shields.io/badge/Redis-0f172a?style=for-the-badge&logo=redis&logoColor=FF4438"/> <img src="https://img.shields.io/badge/Supabase-0f172a?style=for-the-badge&logo=supabase&logoColor=3FCF8E"/></td>
   </tr>
   <tr>
     <td align="center"><strong>Systems</strong></td>
@@ -30,7 +34,7 @@ CS student at La Rochelle University. Passionate about full-stack development an
   </tr>
   <tr>
     <td align="center"><strong>Cloud & DevOps</strong></td>
-    <td><img src="https://img.shields.io/badge/Docker-0f172a?style=for-the-badge&logo=docker&logoColor=2CA5E0"/> <img src="https://img.shields.io/badge/Linux-0f172a?style=for-the-badge&logo=linux&logoColor=FCC624"/> <img src="https://custom-icon-badges.demolab.com/badge/AWS-0f172a?style=for-the-badge&logo=aws&logoColor=FF9900"/> <img src="https://img.shields.io/badge/Git-0f172a?style=for-the-badge&logo=git&logoColor=F05032"/> <img src="https://img.shields.io/badge/Vercel-0f172a?style=for-the-badge&logo=vercel&logoColor=white"/></td>
+    <td><img src="https://img.shields.io/badge/Docker-0f172a?style=for-the-badge&logo=docker&logoColor=2CA5E0"/> <img src="https://img.shields.io/badge/Kubernetes-0f172a?style=for-the-badge&logo=kubernetes&logoColor=326CE5"/> <img src="https://img.shields.io/badge/Linux-0f172a?style=for-the-badge&logo=linux&logoColor=FCC624"/> <img src="https://custom-icon-badges.demolab.com/badge/AWS-0f172a?style=for-the-badge&logo=aws&logoColor=FF9900"/> <img src="https://img.shields.io/badge/Git-0f172a?style=for-the-badge&logo=git&logoColor=F05032"/> <img src="https://img.shields.io/badge/Vercel-0f172a?style=for-the-badge&logo=vercel&logoColor=white"/></td>
   </tr>
   <tr>
     <td align="center"><strong>Tools</strong></td>
