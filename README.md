@@ -15,8 +15,8 @@
 
 <table>
   <tr>
-    <td align="center"><a href="https://github.com/ectoworkflow/ectoworkflow"><img src="images/ectoworkflow.png" width="200" alt="ectoworkflow"/></a></td>
-    <td><a href="https://github.com/ectoworkflow/ectoworkflow"><strong>ectoworkflow</strong></a><br/>Spec-driven workflow for Claude Code</td>
+    <td align="center" width="26%"><a href="https://github.com/ectoworkflow/ectoworkflow"><img src="images/ectoworkflow.png" width="200" alt="ectoworkflow"/></a></td>
+    <td width="74%"><a href="https://github.com/ectoworkflow/ectoworkflow"><strong>ectoworkflow</strong></a><br/>Spec-driven workflow for Claude Code</td>
   </tr>
 </table>
 
